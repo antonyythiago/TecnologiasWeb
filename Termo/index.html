@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo de Palavras</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>Jogo de Palavras</h1>
+
+    <p>Adivinhe a palavra de 5 letras!</p>
+
+    <div id="tabuleiro"></div>
+
+    <form id="formPalpite">
+
+        <input type="text" id="palpite" maxlength="5" placeholder="Digite uma palavra" required>
+
+        <button type="submit" id="tentar">Tentar</button>
+
+    </form>
+
+    <h3 id="mensagem"></h3>
+
+    <button id="novoJogo" hidden>Novo jogo</button>
+
+</body>
+</html>
